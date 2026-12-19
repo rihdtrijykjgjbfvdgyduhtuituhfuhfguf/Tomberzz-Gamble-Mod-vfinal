@@ -47,7 +47,7 @@ public class TomberzzGamble implements ClientModInitializer {
     private void tick(Minecraft mc) {
         if (mc.level == null) { Fx.clear(); return; }
         while (menuKey.consumeClick()) {
-            if (Tracker.onDonutSmp(mc) || Cfg.I.anyServer) mc.setScreenAndShow(new MenuScreen(mc.screen));
+if (Tracker.onDonutSmp(mc) || Cfg.I.anyServer) mc.setScreenAndShow(new MenuScreen(null));
         }
         while (pillKey.consumeClick()) Tracker.showPill();
         Tracker.tick(mc);
